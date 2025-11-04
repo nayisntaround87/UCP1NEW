@@ -6,19 +6,19 @@ module.exports = (sequelize, DataTypes) => {
             primaryKey : true
 
         },
-        Nama_film:{
+        nama_film:{
             type : DataTypes.STRING,
         },
-        Deskripsi:{
+        deskripsi:{
             type : DataTypes.STRING,
         },
-        Sutradara:{
+        sutradara:{
             type : DataTypes.STRING,
         },
-        Tahun_terbit:{
+        tahun_terbit:{
             type : DataTypes.INTEGER,
         },
-         Genre:{
+         genre:{
             type : DataTypes.STRING,
         }
       });
